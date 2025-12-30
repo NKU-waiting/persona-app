@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Persona</string>
+    <string name="home">广场</string>
+    <string name="my_persona">我的</string>
+    <string name="create_persona">创建 Persona</string>
+    <string name="chat">对话</string>
+    <string name="generate_post">生成动态</string>
+    <string name="send">发送</string>
+    <string name="typing">正在输入...</string>
+</resources>
